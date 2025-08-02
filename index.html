@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>MiniShop | Accueil</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <!-- Bootstrap CDN for rapid prototyping -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+      <div class="container">
+        <a class="navbar-brand" href="index.php">MiniShop</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navMenu">
+          <ul class="navbar-nav me-auto">
+            <li class="nav-item"><a class="nav-link active" href="index.php">Accueil</a></li>
+            <li class="nav-item"><a class="nav-link" href="cart.php">Panier</a></li>
+            <li class="nav-item"><a class="nav-link" href="loto.php">Loto</a></li>
+          </ul>
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item"><a class="nav-link" href="login.php">Connexion</a></li>
+            <li class="nav-item"><a class="nav-link" href="register.php">Inscription</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="py-5 bg-light text-center">
+        <div class="container">
+            <h1 class="display-5 fw-bold">Bienvenue sur MiniShop</h1>
+            <p class="lead mb-4">Le site moderne pour acheter des objets et vêtements, et tentez votre chance avec le Loto !</p>
+            <a href="cart.php" class="btn btn-primary btn-lg mx-2">Voir le panier</a>
+            <a href="loto.php" class="btn btn-warning btn-lg mx-2">Jouer au Loto</a>
+        </div>
+    </section>
+
+    <!-- Catalog Section (exemple statique, à rendre dynamique en PHP) -->
+    <section class="container py-4">
+        <h2 class="mb-4">Nos articles populaires</h2>
+        <div class="row">
+            <!-- Exemple de produit, à remplacer par un foreach PHP -->
+            <div class="col-md-4 mb-4">
+                <div class="card h-100 shadow-sm">
+                    <img src="assets/img/produit1.jpg" class="card-img-top" alt="Produit 1">
+                    <div class="card-body">
+                        <h5 class="card-title">T-shirt stylé</h5>
+                        <p class="card-text">Un t-shirt moderne, parfait pour toutes les occasions.</p>
+                        <p class="fw-bold">300 Francs</p>
+                        <a href="product.php?id=1" class="btn btn-outline-primary">Voir</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4 mb-4">
+                <div class="card h-100 shadow-sm">
+                    <img src="assets/img/produit2.jpg" class="card-img-top" alt="Produit 2">
+                    <div class="card-body">
+                        <h5 class="card-title">Montre élégante</h5>
+                        <p class="card-text">Ajoutez une touche raffinée à votre style.</p>
+                        <p class="fw-bold">1200 Francs</p>
+                        <a href="product.php?id=2" class="btn btn-outline-primary">Voir</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4 mb-4">
+                <div class="card h-100 shadow-sm">
+                    <img src="assets/img/produit3.jpg" class="card-img-top" alt="Produit 3">
+                    <div class="card-body">
+                        <h5 class="card-title">Casquette tendance</h5>
+                        <p class="card-text">Pour un look décontracté et branché.</p>
+                        <p class="fw-bold">250 Francs</p>
+                        <a href="product.php?id=3" class="btn btn-outline-primary">Voir</a>
+                    </div>
+                </div>
+            </div>
+            <!-- Fin de l'exemple -->
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white mt-5 py-4">
+        <div class="container text-center">
+            &copy; <?= date('Y') ?> MiniShop - Votre site de shopping moderne
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
